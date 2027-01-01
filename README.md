@@ -37,7 +37,7 @@ npm start
 
 ### 💾 **Admin Dashboard** (Password Protected)
 - **URL**: `http://localhost:3001/admin`
-- **Password**: `GayShit@6969`
+- **Password**: the value of `ADMIN_SECRET` in your environment
 - **Features**:
   - View all 87+ registrations in MySQL
   - Sync FTP data to MySQL (one-click)
